@@ -1,0 +1,7 @@
+*.log
+*.log.gz
+*.pcap
+*.pcapng
+.DS_Store
+__pycache__/
+
